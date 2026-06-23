@@ -19,7 +19,6 @@
 ### Languages
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat\&logo=python\&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat\&logo=javascript\&logoColor=black)
 
 ### Frontend
 
@@ -41,20 +40,7 @@
 
 ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=flat\&logo=git\&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat\&logo=github\&logoColor=white)
-![Arduino](https://img.shields.io/badge/arduino-%2300979D.svg?style=flat\&logo=arduino\&logoColor=white)
 
----
-
-# 🚀 Featured Projects
-
-🏥 **Plataforma Inteligente para Diagnóstico y Seguimiento de Salud**
-Sistema basado en Inteligencia Artificial para apoyo en la detección y monitoreo de enfermedades.
-
-👓 **Lentes Inteligentes para Personas con Discapacidad Visual**
-Proyecto IoT orientado a mejorar la movilidad mediante sensores inteligentes y alertas de proximidad.
-
-🌐 **Aplicaciones Web Full Stack**
-Desarrollo de sistemas web modernos utilizando arquitecturas escalables y APIs REST.
 
 ---
 
