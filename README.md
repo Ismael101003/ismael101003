@@ -1,70 +1,77 @@
-# 👋 Hola, soy Ismael Martínez Ramírez
+👋 ¡Hola! Soy Ismael Martínez Ramírez
+🚀 Full Stack Developer | AI Developer | Ingeniero en TIC
 
-### 🚀 Full Stack Developer | Ingeniero en TIC | Apasionado por la IA
+Soy Ingeniero en Tecnologías de la Información y Comunicaciones apasionado por el desarrollo de software, la Inteligencia Artificial, el Internet de las Cosas (IoT) y la creación de soluciones tecnológicas con impacto real.
 
-🎓 Egresado de Ingeniería en Tecnologías de la Información y Comunicaciones.
+Actualmente me enfoco en el desarrollo de aplicaciones Full Stack, sistemas inteligentes basados en IA y proyectos de innovación tecnológica orientados a resolver problemas del mundo real.
 
-🤖 Desarrollador en Inteligencia Artificial, Machine Learning, IoT y tecnologías emergentes.
+🧠 Sobre mí
+🎓 Ingeniero en Tecnologías de la Información y Comunicaciones.
+🤖 Interés en Inteligencia Artificial, Machine Learning y Automatización.
+🌐 Desarrollo de aplicaciones web modernas y APIs REST.
+📱 Experiencia en proyectos IoT con Arduino y sensores inteligentes.
+🚀 Participante en concursos de innovación tecnológica.
+📚 Aprendiz constante de nuevas tecnologías y arquitecturas de software.
+💻 Tecnologías y Herramientas
+Lenguajes
 
-📚 Comprometido con el aprendizaje continuo, las buenas prácticas de desarrollo y la arquitectura de software moderna.
 
-🎯 Mi objetivo es construir soluciones tecnológicas que generen impacto real y aporten valor a las personas y organizaciones.
 
----
 
-# 💻 Tech Stack
 
-### Lenguajes
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
 
-### Backend & APIs
+Frontend
 
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge\&logo=swagger\&logoColor=black)
 
-### Bases de Datos
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
 
-### Herramientas
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
 
----
+Backend & APIs
 
-# 🚀 Actualmente
 
-* 🔭 Desarrollando proyectos Full Stack.
-* 🌱 Profundizando conocimientos en Inteligencia Artificial.
-* 📖 Mejorando habilidades en arquitectura de software y diseño de APIs.
-* ⚡ Explorando nuevas tecnologías para crear soluciones innovadoras.
 
----
 
-# 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ismael101003&show_icons=true&theme=tokyonight" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismael101003&layout=compact&theme=tokyonight" height="180"/>
-</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ismael101003&theme=tokyonight" />
-</p>
+Bases de Datos
 
----
 
-# 🌐 Conecta conmigo
 
-* 💼 LinkedIn: https://www.linkedin.com/in/isma-tech/
-* 📧 Correo: [ismaelmara724@gmail.com](mailto:ismaelmara724@gmail.com)
 
----
 
-<p align="center">
-  <i>"El software transforma ideas en realidad."</i>
-</p>
+IA y Ciencia de Datos
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ismael101003&label=Visitas&color=0e75b6&style=flat" alt="Contador de visitas" />
-</p>
+
+
+
+
+
+Herramientas
+
+
+
+
+
+
+📈 Estadísticas de GitHub
+
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=ismael101003&show_icons=true&theme=tokyonight" height="180"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismael101003&layout=compact&theme=tokyonight" height="180"/> </p>
+
+<p align="center"> <img src="https://streak-stats.demolab.com/?user=ismael101003&theme=tokyonight"/> </p>
+
+🌱 Actualmente
+🔭 Desarrollando proyectos Full Stack e Inteligencia Artificial.
+🌱 Aprendiendo arquitecturas escalables y diseño de software.
+🤖 Explorando nuevas aplicaciones de IA e IoT.
+📖 Mejorando continuamente mis habilidades técnicas.
+📫 Contacto
+
+💼 LinkedIn: https://www.linkedin.com/in/isma-tech/
+
+📧 Correo: ismaelmara724@gmail.com
+
+<p align="center"> <i>"La tecnología tiene más valor cuando mejora la vida de las personas."</i> </p>
+
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=ismael101003&label=Visitas&color=0e75b6&style=flat" /> </p>
