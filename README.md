@@ -48,21 +48,9 @@ Apasionado por el desarrollo de software, la creación de soluciones digitales y
 Plataforma de aprendizaje de inglés mediante suscripción con integración de pagos y enfoque global.
 **Tecnologías:** TypeScript, Node.js
 
-### 🎮 [Hackateck](https://github.com/Ismael101003/Enlace-A-Tu-Repositorio) <!-- Reemplaza el enlace -->
-Proyecto desarrollado durante un hackathon enfocado en experiencia de usuario e interfaces modernas.
-**Tecnologías:** Vue.js
-
 ### 🤖 [Ghost Flight](https://github.com/Ismael101003/Enlace-A-Tu-Repositorio) <!-- Reemplaza el enlace -->
 Proyecto experimental enfocado en inteligencia artificial y aprendizaje automático.
 **Tecnologías:** Python
-
----
-
-## 🏆 Trofeos de GitHub
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ismael101003&theme=tokyonight&margin-w=15" alt="Trofeos de Ismael" />
-</p>
 
 ---
 
